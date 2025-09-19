@@ -1,0 +1,60 @@
+body{
+    background-color: rgb(20, 26, 26);
+    color: rgb(192, 152, 80);
+    width: 80%;
+    margin:auto
+}
+h1{
+    text-align: center;
+}
+
+p{
+    font-family: 'Roboto', sans-serif;
+     font-size: 24px;
+ }
+
+ table{
+    width: 100%;
+    height: 75px;
+}
+#iron_color{
+    background-color: rgb(68, 44, 42);
+}
+#bronze_color{
+    background-color: brown;
+}
+#silver_color{
+    background-color: grey;
+}
+#gold_color{
+    background-color: rgb(255, 215, 0);
+}
+#plat_color{
+    background-color: lightblue;
+}
+.rank-th{
+    width:20%;
+    color: black; 
+}
+.bronze{
+    text-align: center;
+    background-color: brown; 
+    color: black;
+}
+a{
+    all:unset;
+    text-decoration: underline;
+}
+a:hover{
+    text-decoration: underline overline;
+    cursor: pointer;
+}
+.responsive_video{
+        width: 90%;
+        height: auto;
+        margin: auto;
+}
+.liens{
+    text-align: center;
+    font-size: 10px;
+}
